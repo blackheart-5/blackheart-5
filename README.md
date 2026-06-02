@@ -12,7 +12,6 @@
 ![](https://github-readme-streak-stats.herokuapp.com/?user=blackheart-5&theme=transparent&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=blackheart-5&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=blackheart-5&limit=5&theme=vue&combine_all_yearly_contributions=true)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
