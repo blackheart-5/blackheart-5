@@ -10,7 +10,7 @@ Computer Science student in the Michigan State University Honors College, gradua
 
 | Project | What it does | Stack |
 |---|---|---|
-| [LiveLyn](https://github.com/blackheart-5/DJ-platform) | Event-driven DJ booking marketplace with transactional overlap checks and role-based authorization | TypeScript, Express, Prisma, PostgreSQL, AWS SAM |
+| [LiveLyn](https://blackheart-5.github.io/pkt/) | Event-driven DJ booking marketplace with transactional overlap checks and role-based authorization | TypeScript, Express, Prisma, PostgreSQL, AWS SAM |
 | [triage-agent](https://github.com/blackheart-5/triage-agent) | Zeek and cryptography alert triage with deterministic evidence verification and MITRE ATT&CK mapping | Python, Anthropic API, Zeek, SQLite |
 | [Market-Data Engine](https://github.com/blackheart-5/market-engine) | Streaming anomaly detection and deterministic trade replay | Go, Redpanda, WebSocket, Docker |
 | [Institutional Portfolio Engine](https://github.com/blackheart-5/fintech) | SEC 13F ingestion, portfolio reconstruction, backtesting, and risk analytics | Python, FastAPI, PostgreSQL, NumPy, pandas |
